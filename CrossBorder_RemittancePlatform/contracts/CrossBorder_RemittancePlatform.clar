@@ -485,7 +485,6 @@
     (ok transfer-id)
   )
 )
-
 ;; Complete transfer (operator only)
 (define-public (complete-transfer (transfer-id uint))
   (let
