@@ -542,7 +542,6 @@
     (ok true)
   )
 )
-
 ;; Update KYC tier (owner only)
 (define-public (update-user-kyc (user principal) (new-tier uint))
   (let
