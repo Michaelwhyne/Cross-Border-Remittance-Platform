@@ -324,7 +324,6 @@
     (ok true)
   )
 )
-
 ;; Create a currency corridor
 (define-public (create-corridor 
   (from-currency (string-ascii 10))
