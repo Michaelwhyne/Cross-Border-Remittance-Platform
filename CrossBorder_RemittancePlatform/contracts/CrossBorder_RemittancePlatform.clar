@@ -68,7 +68,6 @@
     is-active: bool
   }
 )
-
 ;; Currency corridors (e.g., USD->NGN, STX->BTC)
 (define-map currency-corridors
   { corridor-id: uint }
