@@ -306,7 +306,6 @@
     (ok true)
   )
 )
-
 ;; Whitelist a beneficiary
 (define-public (add-beneficiary (beneficiary principal) (nickname (string-ascii 50)))
   (begin
