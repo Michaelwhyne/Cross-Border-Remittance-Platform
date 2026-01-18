@@ -119,7 +119,6 @@
     total-hops: uint
   }
 )
-
 ;; Liquidity provider positions
 (define-map liquidity-positions
   { provider: principal, corridor-id: uint }
