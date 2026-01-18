@@ -518,7 +518,6 @@
     (ok true)
   )
 )
-
 ;; Cancel pending transfer
 (define-public (cancel-transfer (transfer-id uint))
   (let
