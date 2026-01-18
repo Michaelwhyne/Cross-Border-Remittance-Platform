@@ -58,7 +58,6 @@
     registration-time: uint
   }
 )
-
 ;; Whitelisted beneficiaries per user
 (define-map whitelisted-beneficiaries
   { sender: principal, beneficiary: principal }
